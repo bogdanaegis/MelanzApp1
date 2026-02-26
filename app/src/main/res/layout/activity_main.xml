@@ -1,0 +1,74 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/background_gradient"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="32dp"
+        android:src="@drawable/ic_party" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MELANŻ APP"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginBottom="32dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_background"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/etPartyName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nazwa imprezy"
+            android:textColor="@color/white"
+            android:textColorHint="#AAA"
+            android:backgroundTint="@color/white" />
+
+        <Spinner
+            android:id="@+id/spinnerDrink"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:entries="@array/drinks_array"
+            android:backgroundTint="@color/white" />
+
+        <CheckBox
+            android:id="@+id/cbPizza"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zamawiamy pizzę?"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp"
+            android:buttonTint="@color/white" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:text="ZOBACZ PODSUMOWANIE"
+        android:background="@drawable/button_gradient"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Status: Czekam..."
+        android:textColor="#CCC" />
+</LinearLayout>
