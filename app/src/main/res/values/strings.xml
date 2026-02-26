@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MelanzApp</string>
+    <string-array name="drinks_array">
+        <item>Piwo</item>
+        <item>Wino</item>
+        <item>Wódka</item>
+        <item>Sok (Kierowca)</item>
+    </string-array>
+</resources>

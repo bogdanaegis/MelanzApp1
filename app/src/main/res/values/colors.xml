@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gradient_start">#0000FF</color> <color name="gradient_end">#FF00FF</color>   <color name="card_bg">#CC2A1A2F</color>      <color name="purple_primary">#6200EE</color>
+</resources>
